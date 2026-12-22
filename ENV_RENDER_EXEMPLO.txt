@@ -1,0 +1,9 @@
+# Configuração inicial segura — manter transmissão desligada
+SINTER_TRANSMISSION_ENABLED=false
+SINTER_AMBIENTE=TESTES
+SINTER_CONVENIO_STATUS=DESCONHECIDO
+# Preencher com as credenciais emitidas para o município (nunca no HTML ou no Git)
+SINTER_CLIENT_ID=
+SINTER_CLIENT_SECRET=
+# Opcional: só se a Receita mudar o endereço
+SINTER_BASE_URL=
